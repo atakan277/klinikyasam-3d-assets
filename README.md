@@ -13,3 +13,5 @@ medical simulation app (klinikyasam.com).
 - `iv.glb` — 5-leg IV stand with casters, 4 hooks, drip bag; origin at floor, height 1.94.
 
 - `monitor.glb` — bedside vitals monitor stand: 5-leg caster base, pole, 0.80 x 0.68 x 0.14 housing (screen centre at z 1.631, top 2.019), top carry handle; screen faces +Z.
+
+- `crashcart.glb` — emergency crash cart: 3 drawers with pulls, top tray, small monitor, oxygen bottle, 4 casters, corner bumpers; origin at floor, 1.505 tall.
